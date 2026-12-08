@@ -1,3 +1,4 @@
+# Python 3.12.3 (pinned in .python-version)
 certifi==2026.11.20
 charset-normalizer==3.5.3
 cloudpickle==3.1.3

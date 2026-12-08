@@ -1,5 +1,4 @@
 {
-  "raw_dir": "0-ressources/rawData",
   "disease_gene": {
     "input_rows": 84038,
     "output_rows": 44959,

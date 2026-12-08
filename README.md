@@ -36,3 +36,14 @@ This is the **most widely accepted** theory, especially for inherited forms of t
 | **Consequence**     | Memory and cognitive impairment         | Neuronal death             |
 
 The two hypotheses are not mutually exclusive: the text itself states that beta-amyloid contributes to the cholinergic deficit, so they can fit together in a single process.
+
+## Environment
+- Python: **3.12.3** (pinned in `.python-version`)
+- Dependencies: pinned in `requirements.txt`
+- Setup:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
