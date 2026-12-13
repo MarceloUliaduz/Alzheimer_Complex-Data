@@ -44,7 +44,7 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 - [x] UMLS CUI: `C0002395`
 - [ ] Collect other codifications: MeSH, ICD-10/ICD-11, SNOMED CT, OMIM, MedGen
 - [ ] Pull rigorous information from official sources (NCBI MedGen, MeSH, GeneReviews, EMBL/Ensembl)
-- [ ] Write a well-cited disease-information paragraph (definition, epidemiology, aetiology)
+- [x] Write a well-cited disease-information paragraph (definition, epidemiology, aetiology)
 
 ### 1.2 SPARQL query
 - [ ] Pick a SPARQL endpoint (e.g. Wikidata, DBpedia, a biomedical endpoint) and inspect annotation properties for the CUI
