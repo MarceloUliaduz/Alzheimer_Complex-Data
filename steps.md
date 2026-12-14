@@ -42,8 +42,8 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 ## 1. Medical terminologies and semantic datasets (Part 1)
 ### 1.1 Disease general information
 - [x] UMLS CUI: `C0002395`
-- [ ] Collect other codifications: MeSH, ICD-10/ICD-11, SNOMED CT, OMIM, MedGen
-- [ ] Pull rigorous information from official sources (NCBI MedGen, MeSH, GeneReviews, EMBL/Ensembl)
+- [x] Collect other codifications: MeSH, ICD-10/ICD-11, SNOMED CT, OMIM, MedGen
+- [x] Pull rigorous information from official sources (NCBI MedGen, MeSH, GeneReviews, EMBL/Ensembl)
 - [x] Write a well-cited disease-information paragraph (definition, epidemiology, aetiology)
 
 ### 1.2 SPARQL query
