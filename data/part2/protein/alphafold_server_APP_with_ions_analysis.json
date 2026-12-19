@@ -1,0 +1,80 @@
+{
+  "job": "JobB",
+  "ions": [
+    "ZN",
+    "CU"
+  ],
+  "protein_chain": "A",
+  "jobA_model": "fold_joba_model_0.cif",
+  "jobB_model": "fold_jobb_model_0.cif",
+  "jobB_ranking_score": 0.79,
+  "jobB_iptm": 0.67,
+  "jobB_ptm": 0.33,
+  "jobB_fraction_disordered": 0.38,
+  "jobB_mean_plddt_all_protein_atoms": 63.97,
+  "jobB_mean_plddt_ca": 67.05,
+  "jobA_mean_plddt_all_protein_atoms": 60.84,
+  "jobA_mean_plddt_ca": 64.21,
+  "ca_rmsd_jobA_vs_jobB_angstrom": 33.584,
+  "ion_ion_distance_angstrom": 1.716,
+  "ion_contacts": {
+    "ZN": {
+      "chain": "B",
+      "xyz": [
+        -6.628,
+        10.308,
+        3.663
+      ],
+      "plddt_bfactor": 68.4,
+      "contacts_within_4A": [
+        {
+          "residue": "HIS",
+          "position": 457,
+          "min_atom_distance": 2.39
+        },
+        {
+          "residue": "HIS",
+          "position": 507,
+          "min_atom_distance": 2.72
+        },
+        {
+          "residue": "HIS",
+          "position": 388,
+          "min_atom_distance": 3.57
+        },
+        {
+          "residue": "MET",
+          "position": 458,
+          "min_atom_distance": 3.97
+        }
+      ]
+    },
+    "CU": {
+      "chain": "C",
+      "xyz": [
+        -6.343,
+        11.999,
+        3.613
+      ],
+      "plddt_bfactor": 67.17,
+      "contacts_within_4A": [
+        {
+          "residue": "HIS",
+          "position": 388,
+          "min_atom_distance": 2.47
+        },
+        {
+          "residue": "HIS",
+          "position": 457,
+          "min_atom_distance": 3.02
+        },
+        {
+          "residue": "TRP",
+          "position": 210,
+          "min_atom_distance": 3.98
+        }
+      ]
+    }
+  },
+  "note": "JobB protein fold differs substantially from JobA (flexible/disordered APP model); JobA protein-only model was used for CB-Dock2."
+}

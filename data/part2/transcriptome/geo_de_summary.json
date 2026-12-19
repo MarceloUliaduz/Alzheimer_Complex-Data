@@ -1,0 +1,348 @@
+{
+  "dataset": "GSE1297",
+  "series_title": "Incipient Alzheimer's Disease: Microarray Correlation Analyses",
+  "platform": "GPL96",
+  "contrast": "AD (Incipient+Moderate+Severe) vs Control",
+  "group_counts": {
+    "Control": 9,
+    "Moderate": 8,
+    "Severe": 7,
+    "Incipient": 7
+  },
+  "samples": 31,
+  "probes_after_filter": 18607,
+  "genes_tested": 12021,
+  "thresholds": {
+    "mean_log2_min": 5.0,
+    "nominal_p": 0.05,
+    "abs_log2fc_min": 0.5,
+    "fdr": 0.05
+  },
+  "counts": {
+    "nominal_significant_probes": 968,
+    "nominal_significant_genes": 877,
+    "up_genes": 322,
+    "down_genes": 591,
+    "fdr_significant_probes": 0,
+    "min_adj_p_value": 0.1466139319831582
+  },
+  "top_genes_by_p": [
+    {
+      "gene_symbol": "PDC",
+      "log2FC": -1.4669404007907216,
+      "p_value": 7.879504056707594e-06,
+      "adj_p_value": 0.1466139319831582
+    },
+    {
+      "gene_symbol": "B4GALT6",
+      "log2FC": -1.5636489262279145,
+      "p_value": 3.542587215198527e-05,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "MRPL15",
+      "log2FC": -0.6973921644811014,
+      "p_value": 4.750499665856492e-05,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "IL9R",
+      "log2FC": 1.3370259739747308,
+      "p_value": 5.944198204367694e-05,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "FAR2",
+      "log2FC": -1.5028026119013225,
+      "p_value": 9.995512078711969e-05,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "MIIP",
+      "log2FC": 0.6537775238352834,
+      "p_value": 0.00011519700671449638,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "TUBG2",
+      "log2FC": -0.4502456807099353,
+      "p_value": 0.00011699394379354667,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "EEF1D",
+      "log2FC": -1.0266993922565524,
+      "p_value": 0.0001257828289351122,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "ZSWIM1",
+      "log2FC": 0.5113756140765169,
+      "p_value": 0.0001294299918989421,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "GPD2",
+      "log2FC": -1.152976956549371,
+      "p_value": 0.00013798258657780852,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "ANK1",
+      "log2FC": -1.269766666857266,
+      "p_value": 0.0001395217529767535,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "PLCB1",
+      "log2FC": -0.702869814961586,
+      "p_value": 0.00017370836378647497,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "SLC35F2",
+      "log2FC": 0.5092761157797305,
+      "p_value": 0.00018009232136895382,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "LTB4R",
+      "log2FC": 1.3393808397829785,
+      "p_value": 0.0002033223295208845,
+      "adj_p_value": 0.2097466271597558
+    },
+    {
+      "gene_symbol": "CNR1",
+      "log2FC": -1.1611732694051593,
+      "p_value": 0.0002252231375253248,
+      "adj_p_value": 0.2097466271597558
+    }
+  ],
+  "selected_ad_genes": [
+    {
+      "gene_symbol": "APP",
+      "log2FC": 0.3911234788478808,
+      "p_value": 0.0018070052509882224,
+      "adj_p_value": 0.25889627323751974
+    },
+    {
+      "gene_symbol": "GFAP",
+      "log2FC": 0.5447395382104823,
+      "p_value": 0.026627857132523233,
+      "adj_p_value": 0.3915465155258998
+    },
+    {
+      "gene_symbol": "CLU",
+      "log2FC": 0.33300470332078724,
+      "p_value": 0.02735512156390392,
+      "adj_p_value": 0.3925762724522104
+    },
+    {
+      "gene_symbol": "APOE",
+      "log2FC": -0.43906746830797694,
+      "p_value": 0.02938053942503384,
+      "adj_p_value": 0.39303911379629336
+    },
+    {
+      "gene_symbol": "PSEN2",
+      "log2FC": -0.3325524448249473,
+      "p_value": 0.1511557555863743,
+      "adj_p_value": 0.5629980309790684
+    },
+    {
+      "gene_symbol": "TREM2",
+      "log2FC": 0.6472334056924991,
+      "p_value": 0.17944621009488473,
+      "adj_p_value": 0.5885696511961079
+    },
+    {
+      "gene_symbol": "BACE1",
+      "log2FC": -0.10252553413837973,
+      "p_value": 0.4337436229711146,
+      "adj_p_value": 0.7757543681809911
+    },
+    {
+      "gene_symbol": "PSEN1",
+      "log2FC": 0.1366237209018184,
+      "p_value": 0.442859025843552,
+      "adj_p_value": 0.7812597045271982
+    },
+    {
+      "gene_symbol": "MAPT",
+      "log2FC": 0.0996260416210415,
+      "p_value": 0.49845101872316155,
+      "adj_p_value": 0.8148322511827321
+    },
+    {
+      "gene_symbol": "BDNF",
+      "log2FC": 0.07202620423675299,
+      "p_value": 0.7662531276015567,
+      "adj_p_value": 0.9321176742470035
+    }
+  ],
+  "enrichment_errors": {},
+  "top_enrichment_terms": {
+    "all|GO_Biological_Process_2023": [
+      {
+        "term": "Chemical Synaptic Transmission (GO:0007268)",
+        "adj_p_value": 0.00017127007036161354,
+        "genes": "GABRB3;GRIA1;CHRM3;SNAP25;STXBP1;NRXN1;SLC1A1;SLC1A4;HTR2A;GLRA1;GRIN2A;RPS6KA1;PENK;BSN;ASIC2;SNCA;GABRA2;GABBR2;SLC12A5;KCND2;HTR1E;SYT1;GABRA5;GAD1;SYN2;GABRG2;GRIN1;CACNB2;DLG2;CDK5;GLRB;SST;PNOC;RIMBP2"
+      },
+      {
+        "term": "Anterograde Trans-Synaptic Signaling (GO:0098916)",
+        "adj_p_value": 0.00017127007036161354,
+        "genes": "GABRB3;GRIA1;CHRM3;SNAP25;NRXN1;SLC1A1;HTR2A;GLRA1;GRIN2A;RPS6KA1;PENK;BSN;ASIC2;SNCA;GABBR2;SLC12A5;KCND2;HTR1E;SYT1;GAD1;SYN2;GRIN1;CACNB2;DLG2;CDK5;GLRB;SST;PNOC"
+      },
+      {
+        "term": "Axon Guidance (GO:0007411)",
+        "adj_p_value": 0.011410370627084379,
+        "genes": "EPHA5;EPHA4;ROBO3;EPHA7;TRIO;SEMA6A;NOTCH1;NRXN1;SEMA4C;GLI2;NELL2;NELL1;GAP43;NFASC;OPHN1;TUBB3;CHN1;PLXNB3;PLXNB2;PLXNC1"
+      },
+      {
+        "term": "Axonogenesis (GO:0007409)",
+        "adj_p_value": 0.011410370627084379,
+        "genes": "EPHA5;EPHA4;ROBO3;EPHA7;TRIO;SEMA6A;NOTCH1;HSP90AB1;APLP2;NRXN1;SEMA4C;CCK;ZDHHC17;GLI2;NELL2;NELL1;NFASC;OPHN1;CDK5;TUBB3;ULK1;B4GALT6;LLGL1"
+      },
+      {
+        "term": "Neurotransmitter Secretion (GO:0007269)",
+        "adj_p_value": 0.011410370627084379,
+        "genes": "RIMS2;SNAP25;RIMS1;PCLO;SYT1;CDK5;NRXN1;STXBP1;SYN2;SNCA"
+      }
+    ],
+    "all|KEGG_2021_Human": [
+      {
+        "term": "Calcium signaling pathway",
+        "adj_p_value": 0.0004784370695361138,
+        "genes": "CHRM3;PTAFR;ITPR1;ATP2A2;HTR2A;PPP3CA;GRIN2A;PPP3R1;EDNRB;FGF20;BDKRB2;CD38;FGF22;PRKCB;ATP2B3;ATP2B1;GRIN1;ITPKB;P2RX5;GNAL;ADORA2B;AGTR1;PPIF;GNAS;VDAC1;PLCB1;FGFR3;MET;CAMK1G"
+      },
+      {
+        "term": "Long-term potentiation",
+        "adj_p_value": 0.01879640181927915,
+        "genes": "GRIA1;PPP3CA;MAP2K1;GRIN2A;PPP3R1;CREBBP;PRKCB;RPS6KA1;ITPR1;PLCB1;GRIN1"
+      },
+      {
+        "term": "Axon guidance",
+        "adj_p_value": 0.01879640181927915,
+        "genes": "EPHA5;EPHA4;NRP1;ROBO3;EPHA7;SEMA6A;LIMK1;SEMA4C;PTPN11;PIK3R1;CDC42;PPP3CA;PPP3R1;CDK5;ABLIM3;PLXNB3;PLXNB2;PLXNC1;MET;PAK4"
+      },
+      {
+        "term": "Human papillomavirus infection",
+        "adj_p_value": 0.01879640181927915,
+        "genes": "TNXB;NOTCH1;ITGB5;ITGB4;ITGB3;UBE3A;PIK3R1;CDC42;ATP6V1H;ATP6V1E1;ATP6V1D;MAGI1;CREBBP;MAP2K1;ATP6V1G2;ITGA4;LAMB1;CCNA1;DLG2;RBL1;COL4A2;APC;NFX1;COL4A1;GNAS;MDM2;ATP6V1B2;COL4A5;LLGL1;ATR"
+      },
+      {
+        "term": "cAMP signaling pathway",
+        "adj_p_value": 0.01879640181927915,
+        "genes": "GRIA1;GABBR2;CREBBP;MAP2K1;PPP1R12A;HTR1E;ATP2A2;ATP2B3;PIK3R1;ATP2B1;GLI1;GLI3;GRIN1;PLD2;NFKBIA;GRIN2A;MC2R;PDE10A;SST;NPY;GNAS;CNGB3"
+      }
+    ],
+    "down|GO_Biological_Process_2023": [
+      {
+        "term": "Chemical Synaptic Transmission (GO:0007268)",
+        "adj_p_value": 8.680222393055007e-08,
+        "genes": "GABRB3;GRIA1;CHRM3;SNAP25;STXBP1;NRXN1;SLC1A1;SLC1A4;HTR2A;GRIN2A;PENK;BSN;ASIC2;SNCA;GABRA2;GABBR2;SLC12A5;KCND2;HTR1E;SYT1;GABRA5;GAD1;SYN2;GABRG2;GRIN1;CACNB2;DLG2;CDK5;GLRB;SST;PNOC;RIMBP2"
+      },
+      {
+        "term": "Anterograde Trans-Synaptic Signaling (GO:0098916)",
+        "adj_p_value": 2.8694380643861514e-07,
+        "genes": "GABRB3;GRIA1;CHRM3;SNAP25;NRXN1;SLC1A1;HTR2A;GRIN2A;PENK;BSN;ASIC2;SNCA;GABBR2;SLC12A5;KCND2;HTR1E;SYT1;GAD1;SYN2;GRIN1;CACNB2;DLG2;CDK5;GLRB;SST;PNOC"
+      },
+      {
+        "term": "Neurotransmitter Secretion (GO:0007269)",
+        "adj_p_value": 0.0003227575038710895,
+        "genes": "RIMS2;SNAP25;RIMS1;PCLO;SYT1;CDK5;NRXN1;STXBP1;SYN2;SNCA"
+      },
+      {
+        "term": "Signal Release From Synapse (GO:0099643)",
+        "adj_p_value": 0.0007919334065237869,
+        "genes": "SNAP25;RIMS1;PCLO;SYT1;CDK5;NRXN1;STXBP1;SYN2;SNCA"
+      },
+      {
+        "term": "Positive Regulation Of Synaptic Transmission (GO:0050806)",
+        "adj_p_value": 0.008064670008211114,
+        "genes": "RIMS2;RIMS1;GRIN2A;RGS14;SYT1;CLSTN3;NRXN1;PLK2;NPTN;CACNG3;GRIN1"
+      }
+    ],
+    "down|KEGG_2021_Human": [
+      {
+        "term": "Calcium signaling pathway",
+        "adj_p_value": 6.008316038596735e-05,
+        "genes": "CHRM3;PRKCB;ITPR1;ATP2A2;ATP2B3;HTR2A;ATP2B1;GRIN1;PPP3CA;GRIN2A;PPP3R1;P2RX5;EDNRB;GNAL;ADORA2B;PPIF;GNAS;BDKRB2;VDAC1;PLCB1;FGFR3;MET;FGF22;CAMK1G"
+      },
+      {
+        "term": "Pathways of neurodegeneration",
+        "adj_p_value": 0.00010905689192334323,
+        "genes": "GRIA1;CHRM3;PSMD11;ITPR1;HTRA2;ATP2A2;KLC1;PPP3CA;GRIN2A;PPP3R1;UCHL1;TUBB3;RB1CC1;NEFL;NEFM;SNCA;MAP2K1;PRKCB;SIGMAR1;SDHD;TUBB4B;TUBA4A;GRIN1;PSMA3;TUBB2A;CDK5;APC;UQCRC1;PPIF;MAP3K10;ULK1;VDAC1;PLCB1;ACTR10;PPID"
+      },
+      {
+        "term": "Alzheimer disease",
+        "adj_p_value": 0.004114462925409447,
+        "genes": "CHRM3;PSMD11;ITPR1;ATP2A2;KLC1;PPP3CA;GRIN2A;PPP3R1;TUBB3;RB1CC1;SNCA;MAP2K1;SDHD;TUBB4B;TUBA4A;GRIN1;PSMA3;TUBB2A;CDK5;APC;UQCRC1;PPIF;ULK1;VDAC1;PLCB1;PPID"
+      },
+      {
+        "term": "Synaptic vesicle cycle",
+        "adj_p_value": 0.006590377677862837,
+        "genes": "SNAP25;RIMS1;ATP6V1G2;SYT1;STXBP1;SLC1A1;ATP6V1B2;ATP6V1H;ATP6V1E1;ATP6V1D"
+      },
+      {
+        "term": "Long-term potentiation",
+        "adj_p_value": 0.006590377677862837,
+        "genes": "GRIA1;PPP3CA;MAP2K1;GRIN2A;PPP3R1;PRKCB;ITPR1;PLCB1;GRIN1"
+      }
+    ],
+    "up|GO_Biological_Process_2023": [
+      {
+        "term": "Cortical Cytoskeleton Organization (GO:0030865)",
+        "adj_p_value": 0.06385222100539505,
+        "genes": "PLEK;RAB13;EZR;LLGL1;RHOQ"
+      },
+      {
+        "term": "Elastic Fiber Assembly (GO:0048251)",
+        "adj_p_value": 0.06385222100539505,
+        "genes": "EFEMP2;TNXB;MYH11"
+      },
+      {
+        "term": "Axon Guidance (GO:0007411)",
+        "adj_p_value": 0.06385222100539505,
+        "genes": "ROBO3;NFASC;SEMA6A;NOTCH1;OPHN1;SEMA4C;PLXNB3;PLXNB2;PLXNC1;GLI2"
+      },
+      {
+        "term": "Cortical Actin Cytoskeleton Organization (GO:0030866)",
+        "adj_p_value": 0.06385222100539505,
+        "genes": "PLEK;RAB13;LLGL1;RHOQ"
+      },
+      {
+        "term": "Establishment Of Epithelial Cell Polarity (GO:0090162)",
+        "adj_p_value": 0.06385222100539505,
+        "genes": "FERMT1;OPHN1;MYO18A;EZR"
+      }
+    ],
+    "up|KEGG_2021_Human": [
+      {
+        "term": "Hematopoietic cell lineage",
+        "adj_p_value": 0.047143267342752315,
+        "genes": "CSF2;IL1R1;ITGB3;HLA-DPB1;CD38;CSF2RA;CD3D;IL9R"
+      },
+      {
+        "term": "Axon guidance",
+        "adj_p_value": 0.16236552212417313,
+        "genes": "ROBO3;SEMA6A;ABLIM3;SEMA4C;PLXNB3;PLXNB2;PLXNC1;PIK3R1;PAK4"
+      },
+      {
+        "term": "Human papillomavirus infection",
+        "adj_p_value": 0.16236552212417313,
+        "genes": "MAGI1;CREBBP;TNXB;NOTCH1;ITGB5;ITGB4;ITGB3;PIK3R1;RBL1;NFX1;MDM2;COL4A5;LLGL1"
+      },
+      {
+        "term": "ECM-receptor interaction",
+        "adj_p_value": 0.16236552212417313,
+        "genes": "TNXB;ITGB5;SDC4;ITGB4;ITGB3;COL4A5"
+      },
+      {
+        "term": "JAK-STAT signaling pathway",
+        "adj_p_value": 0.16236552212417313,
+        "genes": "GH1;CREBBP;CSF2;PIK3R1;CSF2RA;IL9R;GFAP;CRLF2"
+      }
+    ]
+  }
+}

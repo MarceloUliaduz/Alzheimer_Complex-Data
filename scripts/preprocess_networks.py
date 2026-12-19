@@ -3,7 +3,7 @@
 
 Reads the three teacher-provided files (PPI, disease-gene, drug-target),
 applies the preprocessing required by the assignment brief, and writes
-small compressed outputs to ``data/``.
+small compressed outputs to ``data/part3/network/``.
 
 Usage:
     python scripts/preprocess_networks.py
@@ -19,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-OUTPUT_DIR = PROJECT_ROOT / "data"
+OUTPUT_DIR = PROJECT_ROOT / "data" / "part3" / "network"
 
 RAW_DIR_CANDIDATES = (
     PROJECT_ROOT / "0-ressources" / "rawData",

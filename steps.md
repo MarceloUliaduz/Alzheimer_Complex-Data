@@ -17,7 +17,7 @@ source .venv/bin/activate
 ## Repository layout
 What each folder contains:
 - `scripts/` - Python/Bash scripts and notebooks that produce the results (one script per analysis step).
-- `data/` - small, cleaned, shareable tables (gene lists, cleaned network files, abstracts, JSON/SPARQL outputs). Never commit large raw datasets.And give the souce of the data!!!! (scripts / whatever you did)
+- `data/` - small, cleaned, shareable tables organised by part: `part2/genes/`, `part2/protein/`, `part2/transcriptome/`, `part3/network/` (add `part1/`, `part4/`, `part5/` as needed). Never commit large raw datasets, and document the data source (scripts or method).
 - `figures/` - exported figures (PNG/SVG/PDF) referenced in the report. (sams, give the source)
 - `report/` - report source and later, the final PDF.
 - `supplementary/` - material bundled into the submission zip (FASTA, PDB, figures, scripts copy, etc.).
@@ -53,37 +53,39 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 - [ ] Doubts to **Andrea Álvarez Pérez**
 
 ## 2. Bioinformatics (Part 2)
+> Report draft: `report/part2_report.md` · Learning guide: `0-ressources/part2_learning_guide_fr.md` · Manual web servers: `0-ressources/part2_manual_webservers.md`
+> Note: the UniProt accession used here is **APP / P05067** 
 ### 2.1 Disease genes
-- [ ] Query MedGen / DisGeNET for AD-associated genes and save the list (`data/ad_genes.csv`)
-- [ ] Select representative genes (e.g. `APP`, `PSEN1`, `PSEN2`, `APOE`, `MAPT`) and explain their link to AD
-- [ ] Retrieve one gene sequence in FASTA from NCBI Gene/Nucleotide (`data/<gene>.fasta`)
-- [ ] Keep the chosen gene FASTA in the supplementary material
+- [x] Query MedGen / DisGeNET for AD-associated genes and save the list (`data/part2/genes/ad_genes.csv`)
+- [x] Select representative genes (e.g. `APP`, `PSEN1`, `PSEN2`, `APOE`, `MAPT`) and explain their link to AD
+- [x] Retrieve one gene sequence in FASTA from NCBI Gene/Nucleotide (`data/part2/genes/APP_NM_000484.fasta`)
+- [x] Keep the chosen gene FASTA in the supplementary material (`supplementary/APP_NM_000484.fasta`; protein `supplementary/P05067.fasta` also included)
 
 ### 2.2 Proteins
-- [ ] Record the assigned UniProt accession (e.g. APP `P05067`, APOE `P02649`, PSEN1 `P49768`)
-- [ ] Download the protein sequence (`data/<accession>.fasta`)
-- [ ] Describe the protein function and its relationship to AD
-- [ ] Download the experimental PDB from RCSB and note the method (X-ray, NMR, Cryo-EM)
-- [ ] Fetch the AlphaFold model (AlphaFold DB / AlphaFold Server) and note confidence (pLDDT)
-- [ ] Compare experimental vs predicted structure (missing/disordered regions, coverage)
-- [ ] Check interactions with DNA/RNA/ligands/ions and include them in the AlphaFold Server query if relevant
-- [ ] Run cavity detection on the AlphaFold PDB (without entity type) with **CB-Dock2** and save cavity centres/sizes
+- [x] Record the assigned UniProt accession (e.g. APP `P05067`, APOE `P02649`, PSEN1 `P49768`)
+- [x] Download the protein sequence (`data/part2/protein/P05067.fasta`)
+- [x] Describe the protein function and its relationship to AD
+- [x] Download the experimental PDB from RCSB and note the method (X-ray, NMR, Cryo-EM)
+- [x] Fetch the AlphaFold model (AlphaFold DB / AlphaFold Server) and note confidence (pLDDT)
+- [x] Compare experimental vs predicted structure (missing/disordered regions, coverage)
+- [x] Check interactions with DNA/RNA/ligands/ions and include them in the AlphaFold Server query if relevant (Job B with Zn²⁺/Cu²⁺ done; no DNA/RNA annotated)
+- [x] Run cavity detection on the AlphaFold PDB (without entity type) with **CB-Dock2** and save cavity centres/sizes
 
 ### 2.3 Transcriptome
-- [ ] Find an AD **GEO** dataset with expression values and sample annotations (e.g. brain tissue)
-- [ ] Download the expression matrix and metadata (`data/geo_*`)
-- [ ] Preprocess: normalisation, log transform, QC
-- [ ] Differential expression AD vs control (`scripts/differential_expression.*`)
-- [ ] Functional enrichment (GO/KEGG) on the DE genes
-- [ ] Save result tables and figures (volcano, heatmap)
-- [ ] Doubts to **Paloma Tejera Nevado**
+- [x] Find an AD **GEO** dataset with expression values and sample annotations (e.g. brain tissue)
+- [x] Download the expression matrix and metadata (`data/part2/transcriptome/geo_*`)
+- [x] Preprocess: normalisation, log transform, QC
+- [x] Differential expression AD vs control (`scripts/differential_expression.*`)
+- [x] Functional enrichment (GO/KEGG) on the DE genes
+- [x] Save result tables and figures (volcano, heatmap)
+- [x] Doubts to **Paloma Tejera Nevado**
 
 ## 3. Network medicine (Part 3)
 ### 3.0 Preprocess the provided files
 - [x] `disease_gene.tsv`: lowercase disease names; keep types that are **not** `group`/`phenotype`; keep diseases with **≥ 10 genes**
 - [x] `drug_target.csv`: keep only `organism == Humans`; identify drugs by `Name`
 - [x] `PPI.csv`: build the interactome, drop duplicates/self-loops, check symbol/ID mapping
-- [x] Save all cleaned files in `data/` (compressed: `data/disease_gene_clean.tsv.gz`, `data/drug_target_human.csv.gz`, `data/ppi_clean.csv.gz`)
+- [x] Save all cleaned files in `data/` (compressed: `data/part3/network/disease_gene_clean.tsv.gz`, `data/part3/network/drug_target_human.csv.gz`, `data/part3/network/ppi_clean.csv.gz`)
 
 ### 3.1 Disease module
 - [ ] Map AD genes onto the PPI and build the induced subgraph (largest connected component)
@@ -170,9 +172,9 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 |---|---|---|
 | 1.1 Terminologies | Disease info + codes (CUI, MeSH, ICD) | `report/`, `data/` |
 | 1.2 SPARQL | Query + ≤ 5-line summary | `scripts/sparql_ad.rq`, `data/` |
-| 2.1 Genes | Gene list + explanation + FASTA | `data/ad_genes.csv`, `data/*.fasta` |
-| 2.2 Proteins | FASTA + PDB + classical vs AlphaFold + cavities | `data/`, `figures/` |
-| 2.3 Transcriptome | DE + enrichment + figures | `scripts/`, `figures/` |
+| 2.1 Genes | Gene list + explanation + FASTA | `data/part2/genes/` |
+| 2.2 Proteins | FASTA + PDB + classical vs AlphaFold + cavities | `data/part2/protein/`, `figures/` |
+| 2.3 Transcriptome | DE + enrichment + figures | `scripts/`, `data/part2/transcriptome/`, `figures/` |
 | 3.1 Module | Size + significance + subgraph figure | `scripts/`, `figures/` |
 | 3.2 Separation | Overlap vs distant disease comparison | `scripts/`, `figures/` |
 | 3.3 Proximity | Repurposing candidates | `scripts/`, `data/` |

@@ -1,0 +1,10 @@
+{
+  "entry_id": "AF-P05067-F1",
+  "version": 6,
+  "global_plddt": 67.38,
+  "fraction_very_low": 0.357,
+  "fraction_low": 0.088,
+  "fraction_confident": 0.266,
+  "fraction_very_high": 0.288,
+  "model_created": "2025-08-01T00:00:00Z"
+}
