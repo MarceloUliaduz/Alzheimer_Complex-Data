@@ -23,6 +23,7 @@ The same disease is referenced by different identifiers depending on the vocabul
 | ICD-10-CM | `G30.9` (subtypes `G30.0` early-, `G30.1` late-onset) | [5] |
 | ICD-11 | `8A20` | [6] |
 | OMIM | `104300` | [7] |
+| MONDO | `MONDO:0004975` | [2] |
 
 WHO ICD-10 uses the same `G30.x` block; ICD-10-CM is the US clinical modification maintained by CDC/NCHS.
 

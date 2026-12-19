@@ -1,0 +1,15 @@
+# Alzheimer's disease - codifications via annotation properties (MONDO / OBO)
+# Endpoint: https://sparql.hegroup.org/sparql   (HeGroup / Ontobee, OBO SPARQL endpoint)
+#
+# Run (saves the raw JSON results):
+#   curl -sS -G https://sparql.hegroup.org/sparql \
+#        -H "Accept: application/sparql-results+json" \
+#        --data-urlencode "query@scripts/sparql_ad.rq" \
+#        -o data/sparql_results.json
+
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT DISTINCT ?p ?o WHERE {
+  <http://purl.obolibrary.org/obo/MONDO_0004975> ?p ?o .   # term for UMLS CUI C0002395
+  ?p a owl:AnnotationProperty
+}
