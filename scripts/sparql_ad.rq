@@ -6,10 +6,18 @@
 #        -H "Accept: application/sparql-results+json" \
 #        --data-urlencode "query@scripts/sparql_ad.rq" \
 #        -o data/sparql_results.json
+#
+# Or run in Browser at https://sparql.hegroup.org/sparql
 
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
-SELECT DISTINCT ?p ?o WHERE {
-  <http://purl.obolibrary.org/obo/MONDO_0004975> ?p ?o .   # term for UMLS CUI C0002395
-  ?p a owl:AnnotationProperty
+SELECT ?p (MIN(?pLabel) AS ?label) ?o WHERE {
+  <http://purl.obolibrary.org/obo/MONDO_0004975> ?p ?o .
+  ?p a owl:AnnotationProperty .
+  OPTIONAL { ?p rdfs:label ?pLabel }
 }
+GROUP BY ?p ?o
+ORDER BY ?p
+
+
