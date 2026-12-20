@@ -47,10 +47,10 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 - [x] Write a well-cited disease-information paragraph (definition, epidemiology, aetiology)
 
 ### 1.2 SPARQL query
-- [ ] Pick a SPARQL endpoint (e.g. Wikidata, DBpedia, a biomedical endpoint) and inspect annotation properties for the CUI
-- [ ] Save the query and raw results (`scripts/sparql_ad.rq`, `data/sparql_results.*`)
-- [ ] Write a **≤ 5-line** summary highlighting the key findings
-- [ ] Doubts to **Andrea Álvarez Pérez**
+- [x] Pick a SPARQL endpoint (e.g. Wikidata, DBpedia, a biomedical endpoint) and inspect annotation properties for the CUI
+- [x] Save the query and raw results (`scripts/sparql_ad.rq`, `data/sparql_results.*`)
+- [x] Write a **≤ 5-line** summary highlighting the key findings
+- Note: Doubts to **Andrea Álvarez Pérez**
 
 ## 2. Bioinformatics (Part 2)
 > Report draft: `report/part2_report.md` · Learning guide: `0-ressources/part2_learning_guide_fr.md` · Manual web servers: `0-ressources/part2_manual_webservers.md`
@@ -142,7 +142,7 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 - [ ] Run both on the same abstract and save the outputs (`data/llm_*`)
 - [ ] Verify **at least three** relationships against reliable sources (PubMed, UniProt, DrugBank, DisGeNET)
 - [ ] Discuss accuracy, completeness and possible hallucinations
-- [ ] Doubts to **Lucía Prieto Santamaría**
+- Note: Doubts to **Lucía Prieto Santamaría**
 
 ## 6. Figures and reproducibility
 - [ ] Save all figures in `figures/` with descriptive names and reference them in the report
