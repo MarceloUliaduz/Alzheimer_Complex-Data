@@ -1,0 +1,64 @@
+[
+  {
+    "text": "Germline BRCA1 mutations confer a high risk of breast and ovarian cancer, and BRCA2 mutations are associated with the same disease.",
+    "output": {
+      "entities": [
+        {"id": "E1", "text": "BRCA1", "type": "Gene"},
+        {"id": "E2", "text": "BRCA2", "type": "Gene"},
+        {"id": "E3", "text": "breast and ovarian cancer", "type": "Disease"}
+      ],
+      "relationships": [
+        {
+          "subject": "E1",
+          "predicate": "risk_factor_for",
+          "object": "E3",
+          "evidence": "Germline BRCA1 mutations confer a high risk of breast and ovarian cancer",
+          "confidence": "high"
+        },
+        {
+          "subject": "E2",
+          "predicate": "associated_with",
+          "object": "E3",
+          "evidence": "BRCA2 mutations are associated with the same disease",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  {
+    "text": "Alpha-synuclein accumulates in the brains of patients with Parkinson's disease.",
+    "output": {
+      "entities": [
+        {"id": "E1", "text": "alpha-synuclein", "type": "Protein"},
+        {"id": "E2", "text": "Parkinson's disease", "type": "Disease"}
+      ],
+      "relationships": [
+        {
+          "subject": "E1",
+          "predicate": "accumulates_in",
+          "object": "E2",
+          "evidence": "Alpha-synuclein accumulates in the brains of patients with Parkinson's disease",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  {
+    "text": "TDP-43 pathology is a hallmark of amyotrophic lateral sclerosis.",
+    "output": {
+      "entities": [
+        {"id": "E1", "text": "TDP-43", "type": "Protein"},
+        {"id": "E2", "text": "amyotrophic lateral sclerosis", "type": "Disease"}
+      ],
+      "relationships": [
+        {
+          "subject": "E1",
+          "predicate": "pathology_in",
+          "object": "E2",
+          "evidence": "TDP-43 pathology is a hallmark of amyotrophic lateral sclerosis",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+]

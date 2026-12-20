@@ -1,0 +1,8 @@
+{{EXAMPLES}}
+
+Abstract:
+"""
+{{ABSTRACT}}
+"""
+
+Extract all gene/protein-Alzheimer's disease associations stated in the abstract. Return JSON only.

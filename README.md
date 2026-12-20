@@ -57,3 +57,17 @@ source .venv-nlp/bin/activate
 pip install -r requirements-nlp.txt
 python scripts/part5_1_ner.py
 ```
+
+### Part 5.2 LLM extraction
+The LLM prompts and OpenRouter runner are in `data/part5/llm/` and `scripts/part5_2_llm.py`. Copy the template, fill in the key, then run the comparison:
+
+```bash
+cp .env.example .env
+# edit .env and set OPENROUTER_API_KEY
+python scripts/part5_2_llm.py --dry-run
+python scripts/part5_2_llm.py --strategy both --runs 3
+```
+
+The runner loads `.env` automatically; an exported `OPENROUTER_API_KEY` still takes precedence.
+
+The default model is `mistralai/mistral-5-flash`, with normal sampling (`--top-p 1.0`) and three runs per strategy. It does not send `temperature` because the model does not list it as supported. Use `--seed 42` to pin the sampler, or `--json-mode object` if the strict schema is rejected. Prompts, raw responses, parsed JSON, relation table and validation results are written under `data/part5/llm/outputs/`.

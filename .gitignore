@@ -2,5 +2,6 @@
 ressources/
 .venv/
 .venv-nlp/
+.env
 __pycache__/
 .ipynb_checkpoints/

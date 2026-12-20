@@ -1,0 +1,47 @@
+{
+  "entities": [
+    {
+      "id": "E1",
+      "text": "amyloid β",
+      "type": "Protein"
+    },
+    {
+      "id": "E2",
+      "text": "tau",
+      "type": "Protein"
+    },
+    {
+      "id": "E3",
+      "text": "APOE",
+      "type": "Gene"
+    },
+    {
+      "id": "E4",
+      "text": "Alzheimer's disease",
+      "type": "Disease"
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "E1",
+      "predicate": "accumulates_in",
+      "object": "E4",
+      "evidence": "The earliest phase of Alzheimer's disease (cellular phase) happens in parallel with accumulating amyloid β, inducing the spread of tau pathology.",
+      "confidence": "high"
+    },
+    {
+      "subject": "E2",
+      "predicate": "pathology_in",
+      "object": "E4",
+      "evidence": "The earliest phase of Alzheimer's disease (cellular phase) happens in parallel with accumulating amyloid β, inducing the spread of tau pathology.",
+      "confidence": "high"
+    },
+    {
+      "subject": "E3",
+      "predicate": "risk_factor_for",
+      "object": "E4",
+      "evidence": "The risk of Alzheimer's disease is 60-80% dependent on heritable factors, with more than 40 Alzheimer's disease-associated genetic risk loci already identified, of which the APOE alleles have the strongest association with the disease.",
+      "confidence": "high"
+    }
+  ]
+}

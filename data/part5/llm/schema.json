@@ -1,0 +1,45 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "biomedical_relations",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entities", "relationships"],
+      "properties": {
+        "entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "text", "type"],
+            "properties": {
+              "id": {"type": "string"},
+              "text": {"type": "string"},
+              "type": {"type": "string", "enum": ["Disease", "Gene", "Protein"]}
+            }
+          }
+        },
+        "relationships": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["subject", "predicate", "object", "evidence", "confidence"],
+            "properties": {
+              "subject": {"type": "string"},
+              "predicate": {
+                "type": "string",
+                "enum": ["risk_factor_for", "accumulates_in", "pathology_in", "associated_with"]
+              },
+              "object": {"type": "string"},
+              "evidence": {"type": "string"},
+              "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+            }
+          }
+        }
+      }
+    }
+  }
+}

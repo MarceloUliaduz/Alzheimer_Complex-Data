@@ -1,4 +1,6 @@
-# Part 5.1 — Biomedical text processing and named entity recognition
+# Part 5 — Biomedical text processing and LLM-based extraction
+
+## 5.1 Biomedical named entity recognition
 
 **Source.** Scheltens P, De Strooper B, Kivipelto M, Holstege H, Chételat G, Teunissen CE, Cummings J, van der Flier WM. *Alzheimer's disease.* Lancet 2021;397(10284):1577–1590. PMID **33667416**, DOI **10.1016/S0140-6736(20)32205-4**. The PubMed abstract was used as a single paragraph; the title was kept out of the NER input.
 
@@ -43,3 +45,38 @@ python scripts/part5_1_ner.py
 ```
 
 Outputs: `data/part5/ner_gold.csv`, `ner_out_of_scope.csv`, `ner_predictions.csv`, `ner_evaluation_summary.csv`, `ner_evaluation_matches.csv`, `ner_errors.csv`, and `ner_out_of_schema.csv`; token/sentence tables are under `data/part5/preprocessed/`.
+
+## 5.2 LLM-based biomedical knowledge extraction
+
+**Prompting strategies.** The same abstract was processed with two prompts on `mistralai/mistral-5-flash` via OpenRouter: a **zero-shot** prompt containing only instructions and a JSON schema, and a **few-shot** prompt with three examples from other diseases (BRCA1–breast cancer, alpha-synuclein–Parkinson's disease, TDP-43–ALS). Both used the same system prompt, schema, model, and normal sampling (`top_p=1.0`); `temperature` was not sent because the model does not list it as a supported parameter. Each strategy was run three times. The schema required `entities`, `relationships`, `evidence`, and `confidence`, with a fixed predicate set; evidence had to be a verbatim substring. The few-shot examples were deliberately non-AD to prevent copying the target entities.
+
+**Results.** All six runs returned valid JSON with 4 entities and the same 3 relations; all evidence quotes were valid substrings.
+
+| Strategy | Valid runs | Entities | Relations | Prompt tokens/run | Completion tokens/run |
+|---|---:|---:|---:|---:|---:|
+| Zero-shot | 3/3 | 4 | 3 | 883 | 1,011–1,437 |
+| Few-shot | 3/3 | 4 | 3 | 1,474 | 1,085–1,841 |
+
+The semantic result was identical across all runs; only entity ordering/IDs differed, and one few-shot run used a shorter evidence quote. One few-shot attempt initially hit the 2,000-token limit and was truncated mid-JSON; increasing `max_tokens` to 8,000 and recording `finish_reason` resolved this. The final run summary reports `finish_reason = stop` for all six calls.
+
+**Extracted relations and verification.** Entities were normalised to AD (`UMLS:C0002395`; MeSH `D000544`), APOE (NCBI Gene `348`; UniProt `P02649`), amyloid β (UniProt `P05067`; MeSH `D016229`), and tau (UniProt `P10636`; MeSH `D016875`).
+
+| Relation | Evidence in the abstract | Verification |
+|---|---|---|
+| APOE — `risk_factor_for` — AD | “of which the APOE alleles have the strongest association with the disease” | UniProt `P02649` annotates APOE as “Alzheimer disease 2” (OMIM `104310`); PubMed `8346443` reports APOE-ε4 as a major late-onset AD risk factor |
+| amyloid β — `accumulates_in` — AD | “accumulating amyloid β” in the earliest phase of AD | UniProt `P05067` (APP) is annotated as “Alzheimer disease 1” (OMIM `104300`) and describes amyloid-β peptides as major plaque constituents; MeSH `D016229` identifies amyloid β peptides |
+| tau — `pathology_in` — AD | “the spread of tau pathology” | UniProt `P10636` describes hyperphosphorylated tau as the main component of Alzheimer paired helical filaments (PHF/AD P-TAU); MeSH `D016875` identifies tau proteins |
+
+All three relations are therefore supported by both the abstract and independent biomedical sources (accessed 2026-12-20).
+
+**Brief evaluation.** Accuracy was high: all three extracted relations are correct, complete for the chosen target set, and supported by external sources, with no extra entities or hallucinated relations in the final outputs. Evidence quotes were verbatim and high confidence throughout. Few-shot prompting did **not** improve accuracy or completeness on this short, explicit abstract; it only increased the prompt from 883 to 1,474 tokens. The main potential hallucination risks — adding APOE-ε4 when the text says only “APOE alleles”, naming specific anti-amyloid drugs, or overstating “promising treatments” as proven efficacy — were not observed, likely because the prompt restricted extraction to explicitly stated relations and required verbatim evidence. The initial truncated run was a token-budget problem, not a prompting error.
+
+**Limitations.** A single review abstract, a small and explicit relation set, one model, three runs, and manual verification. The drug–disease relation could not be assessed because the abstract contains only drug classes, not named drugs.
+
+**Reproducibility.**
+
+```bash
+python scripts/part5_2_llm.py --strategy both --runs 3
+```
+
+Outputs: prompts and examples in `data/part5/llm/`; raw/parsed runs, `relations.csv`, `validation.csv`, and `run_summary.csv` in `data/part5/llm/outputs/`.

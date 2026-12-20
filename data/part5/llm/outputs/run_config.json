@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-20T22:14:43.818124+00:00",
+  "api_url": "https://openrouter.ai/api/v1/chat/completions",
+  "model": "mistralai/mistral-5-flash",
+  "abstract_file": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/pubmed_abstract.txt",
+  "env_file": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/.env",
+  "prompt_files": {
+    "system": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/llm/prompts/system.txt",
+    "zero_shot": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/llm/prompts/zero_shot.txt",
+    "few_shot": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/llm/prompts/few_shot.txt",
+    "examples": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/llm/few_shot_examples.json",
+    "schema": "/home/ludwig/Documents/OTH/Master/Semester2627/CDH/Alzheimer_Complex-Data/data/part5/llm/schema.json"
+  },
+  "parameters": {
+    "top_p": 1.0,
+    "seed": null,
+    "max_tokens": 8000,
+    "json_mode": "schema",
+    "runs": 3,
+    "temperature": null
+  },
+  "runs": [
+    {
+      "strategy": "zero_shot",
+      "run": 1,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 883,
+      "completion_tokens": 1011,
+      "total_tokens": 1894
+    },
+    {
+      "strategy": "zero_shot",
+      "run": 2,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 883,
+      "completion_tokens": 1437,
+      "total_tokens": 2320
+    },
+    {
+      "strategy": "zero_shot",
+      "run": 3,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 883,
+      "completion_tokens": 1219,
+      "total_tokens": 2102
+    },
+    {
+      "strategy": "few_shot",
+      "run": 1,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 1474,
+      "completion_tokens": 1085,
+      "total_tokens": 2559
+    },
+    {
+      "strategy": "few_shot",
+      "run": 2,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 1474,
+      "completion_tokens": 1841,
+      "total_tokens": 3315
+    },
+    {
+      "strategy": "few_shot",
+      "run": 3,
+      "json_valid": 1,
+      "n_entities": 4,
+      "n_relationships": 3,
+      "n_issues": 0,
+      "finish_reason": "stop",
+      "prompt_tokens": 1474,
+      "completion_tokens": 1725,
+      "total_tokens": 3199
+    }
+  ]
+}

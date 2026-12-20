@@ -1,0 +1,7 @@
+strategy,run,json_valid,n_entities,n_relationships,n_issues,finish_reason,prompt_tokens,completion_tokens,total_tokens
+zero_shot,1,1,4,3,0,stop,883,1011,1894
+zero_shot,2,1,4,3,0,stop,883,1437,2320
+zero_shot,3,1,4,3,0,stop,883,1219,2102
+few_shot,1,1,4,3,0,stop,1474,1085,2559
+few_shot,2,1,4,3,0,stop,1474,1841,3315
+few_shot,3,1,4,3,0,stop,1474,1725,3199

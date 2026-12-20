@@ -137,11 +137,11 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 - [x] Evaluate: correct predictions, missed entities, errors
 
 ### 5.2 LLM-based knowledge extraction
-- [ ] Design **two** prompting strategies (e.g. zero-shot vs few-shot / schema-constrained)
-- [ ] Request structured JSON (entities, relationships, supporting evidence)
-- [ ] Run both on the same abstract and save the outputs (`data/llm_*`)
-- [ ] Verify **at least three** relationships against reliable sources (PubMed, UniProt, DrugBank, DisGeNET)
-- [ ] Discuss accuracy, completeness and possible hallucinations
+- [x] Design **two** prompting strategies (zero-shot vs few-shot)
+- [x] Request structured JSON (entities, relationships, supporting evidence)
+- [x] Run both on the same abstract and save the outputs (`data/part5/llm/outputs/`)
+- [x] Verify **at least three** relationships against reliable sources (PubMed, UniProt, MeSH, OMIM)
+- [x] Discuss accuracy, completeness and possible hallucinations
 - Note: Doubts to **Lucía Prieto Santamaría**
 
 ## 6. Figures and reproducibility

@@ -1,0 +1,32 @@
+=== SYSTEM ===
+You are a biomedical relation extraction system.
+
+Task: extract disease-gene and disease-protein associations from a single PubMed abstract about Alzheimer's disease.
+
+Rules:
+1. Extract only relations explicitly stated in the abstract. Do not use outside knowledge.
+2. Extract only relations whose object is Alzheimer's disease. Normalize all mentions of the disease, including "the disease", to the entity text "Alzheimer's disease".
+3. Extract only gene/protein-Alzheimer's disease relations. Do not extract protein-protein, drug, biomarker, or other relations.
+4. Create one entity record per unique concept. Use gene symbols for genes (e.g., APOE) and the surface form for proteins (e.g., amyloid β, tau).
+5. Allowed predicates: risk_factor_for, accumulates_in, pathology_in, associated_with. Use the most specific predicate supported by the evidence; otherwise use associated_with.
+6. Evidence must be a verbatim substring of the abstract. Do not paraphrase, correct, or extend it.
+7. Do not invent identifiers, drugs, genes, or facts. Do not output identifiers; they will be added separately.
+8. Return JSON only, with exactly the keys "entities" and "relationships". Every subject and object must refer to an entity id defined in "entities".
+
+JSON shape:
+{
+  "entities": [
+    {"id": "E1", "text": "...", "type": "Disease|Gene|Protein"}
+  ],
+  "relationships": [
+    {"subject": "E1", "predicate": "...", "object": "E2", "evidence": "...", "confidence": "high|medium|low"}
+  ]
+}
+
+=== USER ===
+Abstract:
+"""
+In this Seminar, we highlight the main developments in the field of Alzheimer's disease. The most recent data indicate that, by 2050, the prevalence of dementia will double in Europe and triple worldwide, and that estimate is 3 times higher when based on a biological (rather than clinical) definition of Alzheimer's disease. The earliest phase of Alzheimer's disease (cellular phase) happens in parallel with accumulating amyloid β, inducing the spread of tau pathology. The risk of Alzheimer's disease is 60-80% dependent on heritable factors, with more than 40 Alzheimer's disease-associated genetic risk loci already identified, of which the APOE alleles have the strongest association with the disease. Novel biomarkers include PET scans and plasma assays for amyloid β and phosphorylated tau, which show great promise for clinical and research use. Multidomain lifestyle-based prevention trials suggest cognitive benefits in participants with increased risk of dementia. Lifestyle factors do not directly affect Alzheimer's disease pathology, but can still contribute to a positive outcome in individuals with Alzheimer's disease. Promising pharmacological treatments are poised at advanced stages of clinical trials and include anti-amyloid β, anti-tau, and anti-inflammatory strategies.
+"""
+
+Extract all gene/protein-Alzheimer's disease associations stated in the abstract. Return JSON only.
