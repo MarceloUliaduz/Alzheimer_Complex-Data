@@ -1,0 +1,34 @@
+{
+  "abstract_file": "data/part5/pubmed_abstract.txt",
+  "clean_file": "data/part5/preprocessed/abstract_clean.txt",
+  "raw_chars": 1294,
+  "clean_chars": 1294,
+  "raw_equals_clean": true,
+  "n_sentences": 8,
+  "n_tokens": 218,
+  "models": [
+    "core",
+    "bc5cdr",
+    "bionlp13cg",
+    "jnlpba"
+  ],
+  "n_predictions": 82,
+  "predictions_per_model": {
+    "bc5cdr": 11,
+    "bionlp13cg": 8,
+    "core": 59,
+    "jnlpba": 4
+  },
+  "predictions_per_model_label": {
+    "bc5cdr:CHEMICAL": 3,
+    "bc5cdr:DISEASE": 8,
+    "bionlp13cg:CELL": 1,
+    "bionlp13cg:CELLULAR_COMPONENT": 1,
+    "bionlp13cg:GENE_OR_GENE_PRODUCT": 4,
+    "bionlp13cg:ORGANISM": 1,
+    "bionlp13cg:ORGANISM_SUBSTANCE": 1,
+    "core:ENTITY": 59,
+    "jnlpba:DNA": 1,
+    "jnlpba:PROTEIN": 3
+  }
+}

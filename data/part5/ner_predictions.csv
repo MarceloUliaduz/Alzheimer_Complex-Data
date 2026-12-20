@@ -1,0 +1,83 @@
+model,model_name,sent_id,start,end,text,label
+core,en_core_sci_sm,0,8,15,Seminar,ENTITY
+core,en_core_sci_sm,0,39,51,developments,ENTITY
+core,en_core_sci_sm,0,59,64,field,ENTITY
+bc5cdr,en_ner_bc5cdr_md,0,68,87,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,0,68,87,Alzheimer's disease,ENTITY
+core,en_core_sci_sm,1,105,109,data,ENTITY
+core,en_core_sci_sm,1,138,148,prevalence,ENTITY
+bc5cdr,en_ner_bc5cdr_md,1,152,160,dementia,DISEASE
+core,en_core_sci_sm,1,152,160,dementia,ENTITY
+core,en_core_sci_sm,1,176,182,Europe,ENTITY
+core,en_core_sci_sm,1,187,193,triple,ENTITY
+core,en_core_sci_sm,1,214,222,estimate,ENTITY
+core,en_core_sci_sm,1,257,267,biological,ENTITY
+core,en_core_sci_sm,1,281,289,clinical,ENTITY
+core,en_core_sci_sm,1,291,301,definition,ENTITY
+bc5cdr,en_ner_bc5cdr_md,1,305,324,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,1,305,324,Alzheimer's disease,ENTITY
+core,en_core_sci_sm,2,339,344,phase,ENTITY
+bc5cdr,en_ner_bc5cdr_md,2,348,367,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,2,348,367,Alzheimer's disease,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,2,369,377,cellular,CELL
+core,en_core_sci_sm,2,369,383,cellular phase,ENTITY
+core,en_core_sci_sm,2,410,422,accumulating,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,2,423,430,amyloid,GENE_OR_GENE_PRODUCT
+bc5cdr,en_ner_bc5cdr_md,2,423,432,amyloid β,CHEMICAL
+core,en_core_sci_sm,2,423,432,amyloid β,ENTITY
+core,en_core_sci_sm,2,447,453,spread,ENTITY
+core,en_core_sci_sm,2,457,460,tau,ENTITY
+core,en_core_sci_sm,2,461,470,pathology,ENTITY
+core,en_core_sci_sm,3,476,480,risk,ENTITY
+bc5cdr,en_ner_bc5cdr_md,3,484,503,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,3,484,503,Alzheimer's disease,ENTITY
+core,en_core_sci_sm,3,514,523,dependent,ENTITY
+core,en_core_sci_sm,3,527,544,heritable factors,ENTITY
+jnlpba,en_ner_jnlpba_md,3,527,544,heritable factors,PROTEIN
+core,en_core_sci_sm,3,564,612,Alzheimer's disease-associated genetic risk loci,ENTITY
+core,en_core_sci_sm,3,621,631,identified,ENTITY
+bc5cdr,en_ner_bc5cdr_md,3,646,650,APOE,CHEMICAL
+bionlp13cg,en_ner_bionlp13cg_md,3,646,650,APOE,GENE_OR_GENE_PRODUCT
+core,en_core_sci_sm,3,646,650,APOE,ENTITY
+jnlpba,en_ner_jnlpba_md,3,646,658,APOE alleles,DNA
+core,en_core_sci_sm,3,651,658,alleles,ENTITY
+core,en_core_sci_sm,3,678,689,association,ENTITY
+core,en_core_sci_sm,3,699,706,disease,ENTITY
+core,en_core_sci_sm,4,714,724,biomarkers,ENTITY
+core,en_core_sci_sm,4,733,736,PET,ENTITY
+core,en_core_sci_sm,4,737,742,scans,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,4,747,753,plasma,ORGANISM_SUBSTANCE
+core,en_core_sci_sm,4,747,760,plasma assays,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,4,765,772,amyloid,CELLULAR_COMPONENT
+bc5cdr,en_ner_bc5cdr_md,4,765,774,amyloid β,CHEMICAL
+core,en_core_sci_sm,4,765,774,amyloid β,ENTITY
+jnlpba,en_ner_jnlpba_md,4,765,774,amyloid β,PROTEIN
+core,en_core_sci_sm,4,779,793,phosphorylated,ENTITY
+core,en_core_sci_sm,4,794,797,tau,ENTITY
+core,en_core_sci_sm,4,828,836,clinical,ENTITY
+core,en_core_sci_sm,4,841,849,research,ENTITY
+core,en_core_sci_sm,5,855,900,Multidomain lifestyle-based prevention trials,ENTITY
+core,en_core_sci_sm,5,909,927,cognitive benefits,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,5,931,943,participants,ORGANISM
+core,en_core_sci_sm,5,931,943,participants,ENTITY
+core,en_core_sci_sm,5,949,958,increased,ENTITY
+core,en_core_sci_sm,5,959,963,risk,ENTITY
+bc5cdr,en_ner_bc5cdr_md,5,967,975,dementia,DISEASE
+core,en_core_sci_sm,5,967,975,dementia,ENTITY
+core,en_core_sci_sm,6,977,994,Lifestyle factors,ENTITY
+bc5cdr,en_ner_bc5cdr_md,6,1018,1037,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,6,1018,1037,Alzheimer's disease,ENTITY
+core,en_core_sci_sm,6,1038,1047,pathology,ENTITY
+core,en_core_sci_sm,6,1079,1087,positive,ENTITY
+core,en_core_sci_sm,6,1088,1095,outcome,ENTITY
+core,en_core_sci_sm,6,1099,1110,individuals,ENTITY
+bc5cdr,en_ner_bc5cdr_md,6,1116,1135,Alzheimer's disease,DISEASE
+core,en_core_sci_sm,6,1116,1135,Alzheimer's disease,ENTITY
+core,en_core_sci_sm,7,1147,1173,pharmacological treatments,ENTITY
+core,en_core_sci_sm,7,1188,1203,advanced stages,ENTITY
+core,en_core_sci_sm,7,1207,1222,clinical trials,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,7,1235,1247,anti-amyloid,GENE_OR_GENE_PRODUCT
+jnlpba,en_ner_jnlpba_md,7,1235,1247,anti-amyloid,PROTEIN
+core,en_core_sci_sm,7,1235,1249,anti-amyloid β,ENTITY
+bionlp13cg,en_ner_bionlp13cg_md,7,1251,1259,anti-tau,GENE_OR_GENE_PRODUCT
+core,en_core_sci_sm,7,1265,1293,anti-inflammatory strategies,ENTITY

@@ -1,0 +1,15 @@
+gold_id,sent_id,start,end,text,type,identifier,notes
+1,0,68,87,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,
+2,1,305,324,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,
+3,2,348,367,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,
+4,3,484,503,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,
+5,3,564,583,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,nested in AD-associated genetic risk loci
+6,6,1018,1037,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,AD pathology
+7,6,1116,1135,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,individuals with AD
+8,1,152,160,dementia,Disease,MESH:D003704,distinct from AD
+9,5,967,975,dementia,Disease,MESH:D003704,
+10,3,646,650,APOE,Gene,NCBI_GENE:348; UniProt:P02649,not APOE alleles
+11,2,423,432,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid beta peptide
+12,2,457,460,tau,Protein,UniProt:P10636; MESH:D016875,tau pathology; not pathology
+13,4,765,774,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid beta peptide
+14,4,779,797,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,full phrase; boundary challenge

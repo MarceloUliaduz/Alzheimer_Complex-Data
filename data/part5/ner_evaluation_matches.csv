@@ -1,0 +1,166 @@
+model,mode,status,gold_id,gold_text,gold_type,gold_identifier,pred_text,pred_label,gold_start,gold_end,pred_start,pred_end,span_relation,note
+core,exact,TP,1,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,68,87,68,87,exact,
+core,exact,TP,2,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,305,324,305,324,exact,
+core,exact,TP,3,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,348,367,348,367,exact,
+core,exact,TP,4,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,484,503,484,503,exact,
+core,exact,FN,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,,,564,583,,,none,partial/boundary
+core,exact,TP,6,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,1018,1037,1018,1037,exact,AD pathology
+core,exact,TP,7,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,1116,1135,1116,1135,exact,individuals with AD
+core,exact,TP,8,dementia,Disease,MESH:D003704,dementia,ENTITY,152,160,152,160,exact,distinct from AD
+core,exact,TP,9,dementia,Disease,MESH:D003704,dementia,ENTITY,967,975,967,975,exact,
+core,exact,TP,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,APOE,ENTITY,646,650,646,650,exact,not APOE alleles
+core,exact,TP,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,ENTITY,423,432,423,432,exact,amyloid beta peptide
+core,exact,TP,12,tau,Protein,UniProt:P10636; MESH:D016875,tau,ENTITY,457,460,457,460,exact,tau pathology; not pathology
+core,exact,TP,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,ENTITY,765,774,765,774,exact,amyloid beta peptide
+core,exact,FN,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,,,779,797,,,none,partial/boundary
+core,exact,FP,,,,,Seminar,ENTITY,,,8,15,none,spurious
+core,exact,FP,,,,,developments,ENTITY,,,39,51,none,spurious
+core,exact,FP,,,,,field,ENTITY,,,59,64,none,spurious
+core,exact,FP,,,,,data,ENTITY,,,105,109,none,spurious
+core,exact,FP,,,,,prevalence,ENTITY,,,138,148,none,spurious
+core,exact,FP,,,,,Europe,ENTITY,,,176,182,none,spurious
+core,exact,FP,,,,,triple,ENTITY,,,187,193,none,spurious
+core,exact,FP,,,,,estimate,ENTITY,,,214,222,none,spurious
+core,exact,FP,,,,,biological,ENTITY,,,257,267,none,spurious
+core,exact,FP,,,,,clinical,ENTITY,,,281,289,none,spurious
+core,exact,FP,,,,,definition,ENTITY,,,291,301,none,spurious
+core,exact,FP,,,,,phase,ENTITY,,,339,344,none,spurious
+core,exact,FP,,,,,cellular phase,ENTITY,,,369,383,none,spurious
+core,exact,FP,,,,,accumulating,ENTITY,,,410,422,none,spurious
+core,exact,FP,,,,,spread,ENTITY,,,447,453,none,spurious
+core,exact,FP,,,,,pathology,ENTITY,,,461,470,none,spurious
+core,exact,FP,,,,,risk,ENTITY,,,476,480,none,spurious
+core,exact,FP,,,,,dependent,ENTITY,,,514,523,none,spurious
+core,exact,FP,,,,,heritable factors,ENTITY,,,527,544,none,spurious
+core,exact,FP,,,,,Alzheimer's disease-associated genetic risk loci,ENTITY,,,564,612,none,partial/boundary
+core,exact,FP,,,,,identified,ENTITY,,,621,631,none,spurious
+core,exact,FP,,,,,alleles,ENTITY,,,651,658,none,spurious
+core,exact,FP,,,,,association,ENTITY,,,678,689,none,spurious
+core,exact,FP,,,,,disease,ENTITY,,,699,706,none,spurious
+core,exact,FP,,,,,biomarkers,ENTITY,,,714,724,none,spurious
+core,exact,FP,,,,,PET,ENTITY,,,733,736,none,spurious
+core,exact,FP,,,,,scans,ENTITY,,,737,742,none,spurious
+core,exact,FP,,,,,plasma assays,ENTITY,,,747,760,none,spurious
+core,exact,FP,,,,,phosphorylated,ENTITY,,,779,793,none,partial/boundary
+core,exact,FP,,,,,tau,ENTITY,,,794,797,none,partial/boundary
+core,exact,FP,,,,,clinical,ENTITY,,,828,836,none,spurious
+core,exact,FP,,,,,research,ENTITY,,,841,849,none,spurious
+core,exact,FP,,,,,Multidomain lifestyle-based prevention trials,ENTITY,,,855,900,none,spurious
+core,exact,FP,,,,,cognitive benefits,ENTITY,,,909,927,none,spurious
+core,exact,FP,,,,,participants,ENTITY,,,931,943,none,spurious
+core,exact,FP,,,,,increased,ENTITY,,,949,958,none,spurious
+core,exact,FP,,,,,risk,ENTITY,,,959,963,none,spurious
+core,exact,FP,,,,,Lifestyle factors,ENTITY,,,977,994,none,spurious
+core,exact,FP,,,,,pathology,ENTITY,,,1038,1047,none,spurious
+core,exact,FP,,,,,positive,ENTITY,,,1079,1087,none,spurious
+core,exact,FP,,,,,outcome,ENTITY,,,1088,1095,none,spurious
+core,exact,FP,,,,,individuals,ENTITY,,,1099,1110,none,spurious
+core,exact,FP,,,,,pharmacological treatments,ENTITY,,,1147,1173,none,spurious
+core,exact,FP,,,,,advanced stages,ENTITY,,,1188,1203,none,spurious
+core,exact,FP,,,,,clinical trials,ENTITY,,,1207,1222,none,spurious
+core,exact,FP,,,,,anti-amyloid β,ENTITY,,,1235,1249,none,spurious
+core,exact,FP,,,,,anti-inflammatory strategies,ENTITY,,,1265,1293,none,spurious
+core,relaxed,TP,1,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,68,87,68,87,exact,
+core,relaxed,TP,2,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,305,324,305,324,exact,
+core,relaxed,TP,3,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,348,367,348,367,exact,
+core,relaxed,TP,4,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,484,503,484,503,exact,
+core,relaxed,TP,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease-associated genetic risk loci,ENTITY,564,583,564,612,partial,nested in AD-associated genetic risk loci
+core,relaxed,TP,6,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,1018,1037,1018,1037,exact,AD pathology
+core,relaxed,TP,7,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,ENTITY,1116,1135,1116,1135,exact,individuals with AD
+core,relaxed,TP,8,dementia,Disease,MESH:D003704,dementia,ENTITY,152,160,152,160,exact,distinct from AD
+core,relaxed,TP,9,dementia,Disease,MESH:D003704,dementia,ENTITY,967,975,967,975,exact,
+core,relaxed,TP,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,APOE,ENTITY,646,650,646,650,exact,not APOE alleles
+core,relaxed,TP,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,ENTITY,423,432,423,432,exact,amyloid beta peptide
+core,relaxed,TP,12,tau,Protein,UniProt:P10636; MESH:D016875,tau,ENTITY,457,460,457,460,exact,tau pathology; not pathology
+core,relaxed,TP,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,ENTITY,765,774,765,774,exact,amyloid beta peptide
+core,relaxed,TP,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,phosphorylated,ENTITY,779,797,779,793,partial,full phrase; boundary challenge
+core,relaxed,FP,,,,,Seminar,ENTITY,,,8,15,none,spurious
+core,relaxed,FP,,,,,developments,ENTITY,,,39,51,none,spurious
+core,relaxed,FP,,,,,field,ENTITY,,,59,64,none,spurious
+core,relaxed,FP,,,,,data,ENTITY,,,105,109,none,spurious
+core,relaxed,FP,,,,,prevalence,ENTITY,,,138,148,none,spurious
+core,relaxed,FP,,,,,Europe,ENTITY,,,176,182,none,spurious
+core,relaxed,FP,,,,,triple,ENTITY,,,187,193,none,spurious
+core,relaxed,FP,,,,,estimate,ENTITY,,,214,222,none,spurious
+core,relaxed,FP,,,,,biological,ENTITY,,,257,267,none,spurious
+core,relaxed,FP,,,,,clinical,ENTITY,,,281,289,none,spurious
+core,relaxed,FP,,,,,definition,ENTITY,,,291,301,none,spurious
+core,relaxed,FP,,,,,phase,ENTITY,,,339,344,none,spurious
+core,relaxed,FP,,,,,cellular phase,ENTITY,,,369,383,none,spurious
+core,relaxed,FP,,,,,accumulating,ENTITY,,,410,422,none,spurious
+core,relaxed,FP,,,,,spread,ENTITY,,,447,453,none,spurious
+core,relaxed,FP,,,,,pathology,ENTITY,,,461,470,none,spurious
+core,relaxed,FP,,,,,risk,ENTITY,,,476,480,none,spurious
+core,relaxed,FP,,,,,dependent,ENTITY,,,514,523,none,spurious
+core,relaxed,FP,,,,,heritable factors,ENTITY,,,527,544,none,spurious
+core,relaxed,FP,,,,,identified,ENTITY,,,621,631,none,spurious
+core,relaxed,FP,,,,,alleles,ENTITY,,,651,658,none,spurious
+core,relaxed,FP,,,,,association,ENTITY,,,678,689,none,spurious
+core,relaxed,FP,,,,,disease,ENTITY,,,699,706,none,spurious
+core,relaxed,FP,,,,,biomarkers,ENTITY,,,714,724,none,spurious
+core,relaxed,FP,,,,,PET,ENTITY,,,733,736,none,spurious
+core,relaxed,FP,,,,,scans,ENTITY,,,737,742,none,spurious
+core,relaxed,FP,,,,,plasma assays,ENTITY,,,747,760,none,spurious
+core,relaxed,FP,,,,,tau,ENTITY,,,794,797,none,spurious
+core,relaxed,FP,,,,,clinical,ENTITY,,,828,836,none,spurious
+core,relaxed,FP,,,,,research,ENTITY,,,841,849,none,spurious
+core,relaxed,FP,,,,,Multidomain lifestyle-based prevention trials,ENTITY,,,855,900,none,spurious
+core,relaxed,FP,,,,,cognitive benefits,ENTITY,,,909,927,none,spurious
+core,relaxed,FP,,,,,participants,ENTITY,,,931,943,none,spurious
+core,relaxed,FP,,,,,increased,ENTITY,,,949,958,none,spurious
+core,relaxed,FP,,,,,risk,ENTITY,,,959,963,none,spurious
+core,relaxed,FP,,,,,Lifestyle factors,ENTITY,,,977,994,none,spurious
+core,relaxed,FP,,,,,pathology,ENTITY,,,1038,1047,none,spurious
+core,relaxed,FP,,,,,positive,ENTITY,,,1079,1087,none,spurious
+core,relaxed,FP,,,,,outcome,ENTITY,,,1088,1095,none,spurious
+core,relaxed,FP,,,,,individuals,ENTITY,,,1099,1110,none,spurious
+core,relaxed,FP,,,,,pharmacological treatments,ENTITY,,,1147,1173,none,spurious
+core,relaxed,FP,,,,,advanced stages,ENTITY,,,1188,1203,none,spurious
+core,relaxed,FP,,,,,clinical trials,ENTITY,,,1207,1222,none,spurious
+core,relaxed,FP,,,,,anti-amyloid β,ENTITY,,,1235,1249,none,spurious
+core,relaxed,FP,,,,,anti-inflammatory strategies,ENTITY,,,1265,1293,none,spurious
+bc5cdr,exact,TP,1,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,68,87,68,87,exact,
+bc5cdr,exact,TP,2,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,305,324,305,324,exact,
+bc5cdr,exact,TP,3,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,348,367,348,367,exact,
+bc5cdr,exact,TP,4,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,484,503,484,503,exact,
+bc5cdr,exact,FN,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,,,564,583,,,none,missed
+bc5cdr,exact,TP,6,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,1018,1037,1018,1037,exact,AD pathology
+bc5cdr,exact,TP,7,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,1116,1135,1116,1135,exact,individuals with AD
+bc5cdr,exact,TP,8,dementia,Disease,MESH:D003704,dementia,DISEASE,152,160,152,160,exact,distinct from AD
+bc5cdr,exact,TP,9,dementia,Disease,MESH:D003704,dementia,DISEASE,967,975,967,975,exact,
+bc5cdr,relaxed,TP,1,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,68,87,68,87,exact,
+bc5cdr,relaxed,TP,2,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,305,324,305,324,exact,
+bc5cdr,relaxed,TP,3,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,348,367,348,367,exact,
+bc5cdr,relaxed,TP,4,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,484,503,484,503,exact,
+bc5cdr,relaxed,FN,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,,,564,583,,,none,missed
+bc5cdr,relaxed,TP,6,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,1018,1037,1018,1037,exact,AD pathology
+bc5cdr,relaxed,TP,7,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,Alzheimer's disease,DISEASE,1116,1135,1116,1135,exact,individuals with AD
+bc5cdr,relaxed,TP,8,dementia,Disease,MESH:D003704,dementia,DISEASE,152,160,152,160,exact,distinct from AD
+bc5cdr,relaxed,TP,9,dementia,Disease,MESH:D003704,dementia,DISEASE,967,975,967,975,exact,
+bionlp13cg,exact,TP,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,APOE,GENE_OR_GENE_PRODUCT,646,650,646,650,exact,not APOE alleles
+bionlp13cg,exact,FN,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,,,423,432,,,none,partial/boundary
+bionlp13cg,exact,FN,12,tau,Protein,UniProt:P10636; MESH:D016875,,,457,460,,,none,missed
+bionlp13cg,exact,FN,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,,,765,774,,,none,missed
+bionlp13cg,exact,FN,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,,,779,797,,,none,missed
+bionlp13cg,exact,FP,,,,,amyloid,GENE_OR_GENE_PRODUCT,,,423,430,none,partial/boundary
+bionlp13cg,exact,FP,,,,,anti-amyloid,GENE_OR_GENE_PRODUCT,,,1235,1247,none,spurious
+bionlp13cg,exact,FP,,,,,anti-tau,GENE_OR_GENE_PRODUCT,,,1251,1259,none,spurious
+bionlp13cg,relaxed,TP,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,APOE,GENE_OR_GENE_PRODUCT,646,650,646,650,exact,not APOE alleles
+bionlp13cg,relaxed,TP,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid,GENE_OR_GENE_PRODUCT,423,432,423,430,partial,amyloid beta peptide
+bionlp13cg,relaxed,FN,12,tau,Protein,UniProt:P10636; MESH:D016875,,,457,460,,,none,missed
+bionlp13cg,relaxed,FN,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,,,765,774,,,none,missed
+bionlp13cg,relaxed,FN,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,,,779,797,,,none,missed
+bionlp13cg,relaxed,FP,,,,,anti-amyloid,GENE_OR_GENE_PRODUCT,,,1235,1247,none,spurious
+bionlp13cg,relaxed,FP,,,,,anti-tau,GENE_OR_GENE_PRODUCT,,,1251,1259,none,spurious
+jnlpba,exact,FN,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,,,423,432,,,none,missed
+jnlpba,exact,FN,12,tau,Protein,UniProt:P10636; MESH:D016875,,,457,460,,,none,missed
+jnlpba,exact,TP,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,PROTEIN,765,774,765,774,exact,amyloid beta peptide
+jnlpba,exact,FN,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,,,779,797,,,none,missed
+jnlpba,exact,FP,,,,,heritable factors,PROTEIN,,,527,544,none,spurious
+jnlpba,exact,FP,,,,,anti-amyloid,PROTEIN,,,1235,1247,none,spurious
+jnlpba,relaxed,FN,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,,,423,432,,,none,missed
+jnlpba,relaxed,FN,12,tau,Protein,UniProt:P10636; MESH:D016875,,,457,460,,,none,missed
+jnlpba,relaxed,TP,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,amyloid β,PROTEIN,765,774,765,774,exact,amyloid beta peptide
+jnlpba,relaxed,FN,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,,,779,797,,,none,missed
+jnlpba,relaxed,FP,,,,,heritable factors,PROTEIN,,,527,544,none,spurious
+jnlpba,relaxed,FP,,,,,anti-amyloid,PROTEIN,,,1235,1247,none,spurious

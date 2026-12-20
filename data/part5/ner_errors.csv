@@ -1,0 +1,65 @@
+model,error_type,text,label,start,end,gold_id,gold_text,gold_type,gold_identifier,details
+core,partial_or_boundary,Alzheimer's disease-associated genetic risk loci,ENTITY,564,612,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,overlaps but does not exactly match the gold span
+core,partial_or_boundary,phosphorylated,ENTITY,779,793,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,overlaps but does not exactly match the gold span
+core,spurious,Seminar,ENTITY,8,15,,,,,spurious
+core,spurious,developments,ENTITY,39,51,,,,,spurious
+core,spurious,field,ENTITY,59,64,,,,,spurious
+core,spurious,data,ENTITY,105,109,,,,,spurious
+core,spurious,prevalence,ENTITY,138,148,,,,,spurious
+core,spurious,Europe,ENTITY,176,182,,,,,spurious
+core,spurious,triple,ENTITY,187,193,,,,,spurious
+core,spurious,estimate,ENTITY,214,222,,,,,spurious
+core,spurious,biological,ENTITY,257,267,,,,,spurious
+core,spurious,clinical,ENTITY,281,289,,,,,spurious
+core,spurious,definition,ENTITY,291,301,,,,,spurious
+core,spurious,phase,ENTITY,339,344,,,,,spurious
+core,spurious,cellular phase,ENTITY,369,383,,,,,spurious
+core,spurious,accumulating,ENTITY,410,422,,,,,spurious
+core,spurious,spread,ENTITY,447,453,,,,,spurious
+core,spurious,pathology,ENTITY,461,470,,,,,spurious
+core,spurious,risk,ENTITY,476,480,,,,,spurious
+core,spurious,dependent,ENTITY,514,523,,,,,spurious
+core,spurious,heritable factors,ENTITY,527,544,,,,,spurious
+core,spurious,identified,ENTITY,621,631,,,,,spurious
+core,spurious,alleles,ENTITY,651,658,,,,,spurious
+core,spurious,association,ENTITY,678,689,,,,,spurious
+core,spurious,disease,ENTITY,699,706,,,,,spurious
+core,spurious,biomarkers,ENTITY,714,724,,,,,spurious
+core,spurious,PET,ENTITY,733,736,,,,,spurious
+core,spurious,scans,ENTITY,737,742,,,,,spurious
+core,spurious,plasma assays,ENTITY,747,760,,,,,spurious
+core,spurious,tau,ENTITY,794,797,,,,,spurious
+core,spurious,clinical,ENTITY,828,836,,,,,spurious
+core,spurious,research,ENTITY,841,849,,,,,spurious
+core,spurious,Multidomain lifestyle-based prevention trials,ENTITY,855,900,,,,,spurious
+core,spurious,cognitive benefits,ENTITY,909,927,,,,,spurious
+core,spurious,participants,ENTITY,931,943,,,,,spurious
+core,spurious,increased,ENTITY,949,958,,,,,spurious
+core,spurious,risk,ENTITY,959,963,,,,,spurious
+core,spurious,Lifestyle factors,ENTITY,977,994,,,,,spurious
+core,spurious,pathology,ENTITY,1038,1047,,,,,spurious
+core,spurious,positive,ENTITY,1079,1087,,,,,spurious
+core,spurious,outcome,ENTITY,1088,1095,,,,,spurious
+core,spurious,individuals,ENTITY,1099,1110,,,,,spurious
+core,spurious,pharmacological treatments,ENTITY,1147,1173,,,,,spurious
+core,spurious,advanced stages,ENTITY,1188,1203,,,,,spurious
+core,spurious,clinical trials,ENTITY,1207,1222,,,,,spurious
+core,spurious,anti-amyloid β,ENTITY,1235,1249,,,,,spurious
+core,spurious,anti-inflammatory strategies,ENTITY,1265,1293,,,,,spurious
+bc5cdr,missed,Alzheimer's disease,Disease,564,583,5,Alzheimer's disease,Disease,UMLS:C0002395; MESH:D000544,missed
+bionlp13cg,partial_or_boundary,amyloid,GENE_OR_GENE_PRODUCT,423,430,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,overlaps but does not exactly match the gold span
+bionlp13cg,missed,tau,Protein,457,460,12,tau,Protein,UniProt:P10636; MESH:D016875,missed
+bionlp13cg,missed,amyloid β,Protein,765,774,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,missed
+bionlp13cg,missed,phosphorylated tau,Protein,779,797,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,missed
+bionlp13cg,spurious,anti-amyloid,GENE_OR_GENE_PRODUCT,1235,1247,,,,,spurious
+bionlp13cg,spurious,anti-tau,GENE_OR_GENE_PRODUCT,1251,1259,,,,,spurious
+jnlpba,missed,amyloid β,Protein,423,432,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,missed
+jnlpba,missed,tau,Protein,457,460,12,tau,Protein,UniProt:P10636; MESH:D016875,missed
+jnlpba,missed,phosphorylated tau,Protein,779,797,14,phosphorylated tau,Protein,UniProt:P10636; MESH:D016875,missed
+jnlpba,spurious,heritable factors,PROTEIN,527,544,,,,,spurious
+jnlpba,spurious,anti-amyloid,PROTEIN,1235,1247,,,,,spurious
+bc5cdr,wrong_type_or_out_of_schema,amyloid β,CHEMICAL,423,432,11,amyloid β,Protein,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+bc5cdr,wrong_type_or_out_of_schema,APOE,CHEMICAL,646,650,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,overlaps gold but label is outside the target schema
+bc5cdr,wrong_type_or_out_of_schema,amyloid β,CHEMICAL,765,774,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+bionlp13cg,wrong_type_or_out_of_schema,amyloid,CELLULAR_COMPONENT,765,772,13,amyloid β,Protein,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+jnlpba,wrong_type_or_out_of_schema,APOE alleles,DNA,646,658,10,APOE,Gene,NCBI_GENE:348; UniProt:P02649,overlaps gold but label is outside the target schema

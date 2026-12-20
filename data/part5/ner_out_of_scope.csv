@@ -1,0 +1,14 @@
+item_id,sent_id,start,end,text,category,reason
+1,7,1235,1249,anti-amyloid β,DrugClass,"therapeutic class, not a named drug"
+2,7,1251,1259,anti-tau,DrugClass,"therapeutic class, not a named drug"
+3,7,1265,1293,anti-inflammatory strategies,DrugClass,"therapeutic class, not a named drug"
+4,3,695,706,the disease,Anaphor,refers to AD; coreference out of scope
+5,4,714,724,biomarkers,Biomarker,biomarker is not one of the target entity types
+6,4,733,742,PET scans,Diagnostic,"imaging procedure, not a target entity"
+7,4,747,760,plasma assays,Diagnostic,"assay, not a target entity"
+8,2,369,383,cellular phase,DiseaseStage,"stage description, not a disease mention"
+9,1,176,182,Europe,Location,"location, out of scope"
+10,1,128,132,2050,Time,"year, out of scope"
+11,3,507,513,60-80%,Quantity,"percentage, out of scope"
+12,7,1207,1222,clinical trials,TrialPhase,"trial stage, out of scope"
+13,7,1188,1203,advanced stages,TrialPhase,"trial stage, out of scope"

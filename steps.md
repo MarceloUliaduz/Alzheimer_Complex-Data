@@ -48,7 +48,7 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 
 ### 1.2 SPARQL query
 - [x] Pick a SPARQL endpoint (e.g. Wikidata, DBpedia, a biomedical endpoint) and inspect annotation properties for the CUI
-- [x] Save the query and raw results (`scripts/sparql_ad.rq`, `data/sparql_results.*`)
+- [x] Save the query and raw results (`scripts/sparql_ad.rq`, `data/part1/sparql_results.*`)
 - [x] Write a **≤ 5-line** summary highlighting the key findings
 - Note: Doubts to **Andrea Álvarez Pérez**
 
@@ -130,11 +130,11 @@ Commit a **dependency file**, never the virtualenv. Pick one tool:
 
 ## 5. NLP and LLMs (Part 5)
 ### 5.1 Biomedical NER
-- [ ] Select one PubMed abstract on AD and save the text (`data/pubmed_abstract.txt`)
-- [ ] Apply basic NLP preprocessing (tokenisation, sentence splitting)
-- [ ] Run a biomedical NER tool/model (scispaCy, PubTator or a biomedical Transformer)
-- [ ] Extract diseases, genes, proteins and drugs with identifiers (UMLS/MeSH) where available
-- [ ] Evaluate: correct predictions, missed entities, errors
+- [x] Select one PubMed abstract on AD and save the text (`data/part5/pubmed_abstract.txt`)
+- [x] Apply basic NLP preprocessing (tokenisation, sentence splitting)
+- [x] Run a biomedical NER tool/model (scispaCy, PubTator or a biomedical Transformer)
+- [x] Extract diseases, genes, proteins and drugs with identifiers (UMLS/MeSH) where available — no named drugs in the abstract; drug classes recorded as out of scope
+- [x] Evaluate: correct predictions, missed entities, errors
 
 ### 5.2 LLM-based knowledge extraction
 - [ ] Design **two** prompting strategies (e.g. zero-shot vs few-shot / schema-constrained)

@@ -1,0 +1,9 @@
+model,text,label,sent_id,start,end,overlaps_gold_ids,overlaps_gold_types,overlaps_gold_text,overlaps_gold_identifiers,note
+bc5cdr,amyloid β,CHEMICAL,2,423,432,11,Protein,amyloid β,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+bc5cdr,APOE,CHEMICAL,3,646,650,10,Gene,APOE,NCBI_GENE:348; UniProt:P02649,overlaps gold but label is outside the target schema
+bc5cdr,amyloid β,CHEMICAL,4,765,774,13,Protein,amyloid β,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+bionlp13cg,cellular,CELL,2,369,377,,,,,no gold overlap
+bionlp13cg,plasma,ORGANISM_SUBSTANCE,4,747,753,,,,,no gold overlap
+bionlp13cg,amyloid,CELLULAR_COMPONENT,4,765,772,13,Protein,amyloid β,UniProt:P05067; MESH:D016229,overlaps gold but label is outside the target schema
+bionlp13cg,participants,ORGANISM,5,931,943,,,,,no gold overlap
+jnlpba,APOE alleles,DNA,3,646,658,10,Gene,APOE,NCBI_GENE:348; UniProt:P02649,overlaps gold but label is outside the target schema

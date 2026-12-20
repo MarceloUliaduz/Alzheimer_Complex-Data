@@ -47,3 +47,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+### Part 5 NLP environment
+scispaCy requires Python `<3.13` and NumPy `<2`, so it uses a separate environment:
+
+```bash
+python3 -m venv .venv-nlp
+source .venv-nlp/bin/activate
+pip install -r requirements-nlp.txt
+python scripts/part5_1_ner.py
+```
